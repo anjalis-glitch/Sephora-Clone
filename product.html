@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!--Fontawsome-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+</head>
+<body>
+    <div class="topbar bg-dark text-white small">
+    <div class="container d-flex justify-content-between align-items-center py-1">
+      <div>Free shipping on orders ₹xxxx • Easy returns</div>
+      <div class="d-none d-md-block">Delivering across India</div>
+    </div>
+  </div>
+
+  <!-- ======= TOP HEADER ======= -->
+  <div class="bg-white  py-2">
+    <div class="container d-flex justify-content-between align-items-center">
+      <img src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/company/5842/applications/6523fa5f41f4eb4c10a1d869/application/pictures/free-logo/resize-w:1280/b0ftwtPw4-Sephora-India.webp" width="20%" alt="">
+      <div class="search-bar d-flex align-items-center">
+        <input type="text" class="form-control form-control-sm me-2" placeholder="Search for brands and products">
+        <button class="btn btn-dark btn-sm"><i class="fa fa-search"></i></button>
+      </div>
+      <img src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/company/5842/applications/6523fa5f41f4eb4c10a1d869/theme/pictures/free/original/c1ecbef918fa__free_shipping_banner.png" width="20%" alt="">
+    </div>
+  </div>
+
+  <!-- ======= MAIN NAVBAR ======= -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm border-bottom">
+    <div class="container">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-center" id="mainNav">
+        <ul class="navbar-nav text-uppercase fw-semibold">
+          <li class="nav-item"><a class="nav-link" href="#">New</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Brands</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Makeup</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Skincare</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Hair</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Tools & Brushes</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Bath & Body</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Fragrance</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Clean</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Gifts</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Sale</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <img src="https://cdn-eu.dynamicyield.com/api/9880511/images/23ee3f70bb09.jpg" alt="">
+
+  <div class="container py-5">
+
+  <div class="row">
+
+    <!-- LEFT SIDE IMAGE GALLERY -->
+    <div class="col-lg-6 text-center">
+
+      <!-- Main Image -->
+      <img id="mainImg" 
+        src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/products/pictures/item/free/resize-w:1024/000000000494587189/-KI5bEUVL-000000000494587189_1.jpg" 
+        class="img-fluid  p-3" style="max-width: 450px;" alt="Product">
+
+      <!-- Thumbnail Row -->
+      <div class="d-flex justify-content-center gap-3 mt-3">
+
+        <img onclick="changeImage(this)" 
+          src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/products/pictures/item/free/resize-w:360/000000000494587189/-KI5bEUVL-000000000494587189_1.jpg" 
+          class="thumb active border p-1" >
+
+        <img onclick="changeImage(this)" 
+          src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/products/pictures/item/free/resize-w:360/000000000494587189/RAwMTX2cm3-000000000494587189_2.jpg" 
+          class="thumb border p-1" >
+
+        <img onclick="changeImage(this)" 
+          src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/products/pictures/item/free/resize-w:360/000000000494587189/u_TLc1ZUNJ-000000000494587189_3.jpg" 
+          class="thumb border p-1">
+
+        <img onclick="changeImage(this)" 
+          src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/products/pictures/item/free/resize-w:360/000000000494587189/N3ENuX1y3N-000000000494587189_4.jpg" 
+          class="thumb border p-1">
+
+      </div>
+    </div>
+
+    <!-- RIGHT SIDE PRODUCT INFO -->
+    <div class="col-lg-6">
+
+      <p class="text-danger fw-bold small">NEW</p>
+      <h5 class="fw-bold mb-0">GIVENCHY</h5>
+
+      <h4 class="my-2">Rose Perfecto Shine Serum Lipstick • 3.2g</h4>
+
+      <p class="text-muted small">
+        ⭐ 4.7 (303)
+      </p>
+
+      <p class="fw-bold fs-4">MRP ₹4,800</p>
+      <p class="text-muted small">*Inclusive of all taxes</p>
+
+      <!-- Shades -->
+      <p class="fw-bold mt-3 mb-1">Shade: N110</p>
+
+      
+      <button class="btn btn-outline-dark btn-sm mb-3">VIEW ALL SHADE</button>
+
+      <!-- Pincode -->
+      <div class="d-flex gap-2 mb-3">
+        <input type="text" placeholder="Enter Pincode" class="form-control w-50">
+        <button class="btn btn-dark">CHECK DELIVERY</button>
+      </div>
+
+      <!-- Quantity & Add to Bag -->
+      <div class="d-flex align-items-center gap-3 mb-4">
+        <label class="fw-bold">QTY:</label>
+        <select class="form-select w-auto">
+          <option>1</option>
+          <option>2</option>
+          <option>3</option>
+        </select>
+       <a href="cart.html"> <button class="btn btn-danger flex-grow-1 py-2 fw-bold">ADD TO BAG</button></a>
+      </div>
+
+      <hr>
+
+      <!-- DESCRIPTION -->
+      <h6 class="fw-bold">DESCRIPTION</h6>
+      <p class="fw-bold small mb-1">What it is:</p>
+      <p class="small text-muted">
+      Discover Rose Perfecto Shine Serum Lipstick, the new hybrid care and color lipstick with an ultra-shiny finish. Intense color meets potent Plump Complex featuring hyaluronic acid and vitamin C offering 8 hours plumping care* and 24 hours hydration* for visibly beautified lips. The melting oil-in-stick texture envelops lips in comfort and vibrant color in just one stroke.
+
+Benefits: 8 hours plumping care* & 24 hours hydration*
+Finish: High shine
+Ingredient Preferences: Hyaluronic acid, Vitamin C & Squalane
+Concerns: Dryness
+
+CARE MEETS COLOR 
+The 95% skincare-based***formula is enriched with powerful ingredients that care for the lips. Vitamin C and hyaluronic acid help plump and smooth, while pink pepper oil helps to strengthen the skin. Squalane helps to deep hydration and softness and the 5-oils complex helps boost lip radiance by six times** for a long-wear high-shine finish.
+
+
+      </p>
+      <a href="#" class="text-danger small fw-bold">+ View Full Description</a>
+
+      <hr>
+
+      <!-- INGREDIENTS -->
+      <h6 class="fw-bold">INGREDIENTS</h6>
+      <p class="small text-muted">
+Methyl Hydrogenated Rosinate, Squalane, Polyglyceryl-2 Triisostearate, Helianthus Annuus (Sunflower) Seed Wax, Dimer Dilinoleyl Dimer Dilinoleate, Hydrogenated Styrene/Methylstyrene/Indene Copolymer, Sorbitan Olivate, Stearyl Heptanoate, Ethylhexyl Palmitate, Cera Alba (Beeswax), Synthetic Fluorphlogopite, Stearyl Caprylate, Sucrose Tetrastearate Triacetate, Parfum (Fragrance), Trimethylolpropane Triisostearate, Oryza Sativa (Rice) Bran Wax, Brassica Campestris (Rapeseed) Seed Oil, Calcium Aluminum Borosilicate, Opuntia Ficus-Indica Flower Extract, Camelina Sativa Seed Oil, Ascorbyl Tetraisopalmitate, Pentaerythrityl Tetra-Di-T-Butyl Hydroxyhydrocinnamate, Schinus Terebinthifolius Seed Extract, Trihydroxystearin, Propyl Gallate, Sodium Hyaluronate, [+/- Ci 77891 (Titanium Dioxide), Ci 77491 (Iron Oxides), Ci 19140 (Yellow 5 Lake), Ci 15850 (Red 7), Ci 42090 (Blue 1 Lake)]
+      </p>
+      <a href="#" class="text-danger small fw-bold">+ View Full Ingredients</a>
+
+      <hr>
+
+      <!-- HOW TO -->
+      <h6 class="fw-bold">HOW TO</h6>
+      <p class="small text-muted">
+       TIPS
+
+Start in the center of your lips and glide the lipstick towards the corners of the mouth, beginning with the upper lip and continuing with the lower lip.
+
+YOUR PERFECT GLOW RITUAL
+Apply Prisme Libre Skin-Caring Glow Serum Foundation for a next-level luminous base.
+Add a touch of Prisme Libre Blush to illuminate and sculpt your cheeks for a healthy flush.
+Finish your look with a coat of Rose Perfecto Shine Serum Lipstick for a fresh pop of color.
+
+      </p>
+      <a href="#" class="text-danger small fw-bold">+ View Full How-To</a>
+
+      <hr>
+
+      <!-- ADDITIONAL INFO -->
+      <h6 class="fw-bold">ADDITIONAL INFORMATION</h6>
+      <p class="small text-muted">Return Policy: Easy 14-day returns</p>
+      <p class="small text-muted">Country of Origin: France</p>
+      <p></p>
+
+      <a href="#" class="text-danger small fw-bold">+ View Full Additional Information</a>
+
+    </div>
+  </div>
+</div>
+
+<div class="container my-5">
+
+  <h3 class="fw-bold mb-4">REVIEWS</h3>
+
+  <div class="row align-items-start">
+
+    <!-- Rating Snapshot -->
+    <div class="col-md-4 mb-4">
+      <div class="d-flex align-items-center mb-2">
+        <img src="authentic-review-logo.png" alt="" style="height: 32px;">
+      </div>
+
+      <h6 class="fw-bold">Rating Snapshot</h6>
+      <p class="small text-muted mb-3">Select a row below to filter reviews.</p>
+
+      <!-- Star Rows -->
+      <div class="rating-row mb-2">
+        <div class="d-flex justify-content-between small">
+          <span>5 stars</span><span>232</span>
+        </div>
+        <div class="progress" style="height: 8px;">
+          <div class="progress-bar bg-danger" style="width: 80%;"></div>
+        </div>
+      </div>
+
+      <div class="rating-row mb-2">
+        <div class="d-flex justify-content-between small">
+          <span>4 stars</span><span>53</span>
+        </div>
+        <div class="progress" style="height: 8px;">
+          <div class="progress-bar bg-danger" style="width: 20%;"></div>
+        </div>
+      </div>
+
+      <div class="rating-row mb-2">
+        <div class="d-flex justify-content-between small">
+          <span>3 stars</span><span>10</span>
+        </div>
+        <div class="progress" style="height: 8px;">
+          <div class="progress-bar bg-danger" style="width: 10%;"></div>
+        </div>
+      </div>
+
+      <div class="rating-row mb-2">
+        <div class="d-flex justify-content-between small">
+          <span>2 stars</span><span>5</span>
+        </div>
+        <div class="progress" style="height: 8px;">
+          <div class="progress-bar bg-danger" style="width: 2%;"></div>
+        </div>
+      </div>
+
+      <div class="rating-row mb-2">
+        <div class="d-flex justify-content-between small">
+          <span>1 star</span><span>3</span>
+        </div>
+        <div class="progress" style="height: 8px;">
+          <div class="progress-bar bg-danger" style="width: 1%;"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Overall Rating -->
+    <div class="col-md-4 text-center mb-4">
+      <h1 class="fw-bold mb-0">4.7</h1>
+      <div class="text-danger fs-4">★★★★★</div>
+
+      <a href="#" class="text-danger small d-block mb-1">303 Reviews</a>
+      <p class="small text-muted">
+        283 out of 298 (95%) reviewers recommend this product
+      </p>
+    </div>
+
+    <!-- Review This Product -->
+    <div class="col-md-4 text-center mb-4">
+      <h6 class="fw-bold mb-3">Review this Product</h6>
+
+      <div class="d-flex justify-content-center gap-2 mb-2">
+        <!-- Fake interactive stars -->
+        <span class="border border-danger p-2 rounded text-danger fs-4">☆</span>
+        <span class="border border-danger p-2 rounded text-danger fs-4">☆</span>
+        <span class="border border-danger p-2 rounded text-danger fs-4">☆</span>
+        <span class="border border-danger p-2 rounded text-danger fs-4">☆</span>
+        <span class="border border-danger p-2 rounded text-danger fs-4">☆</span>
+      </div>
+
+      <p class="small text-muted">
+        Adding a review will require a valid email for verification
+      </p>
+    </div>
+  </div>
+
+  <hr class="my-4">
+
+  <!-- Filter Reviews -->
+  <h6 class="fw-bold">Filter Reviews</h6>
+
+  <div class="search-wrapper position-relative mb-4" style="max-width:400px;">
+    <input type="text" class="form-control" placeholder="Search topics and reviews">
+    <span class="position-absolute top-50 end-0 translate-middle-y pe-3 text-danger">
+      🔍
+    </span>
+  </div>
+
+  <!-- Rating & Locale Dropdown Row -->
+  <div class="d-flex gap-3 flex-wrap mb-4">
+    <select class="form-select" style="width:150px;">
+      <option>Rating</option>
+      <option>5 stars</option>
+      <option>4 stars</option>
+    </select>
+
+    <select class="form-select" style="width:150px;">
+      <option>Locale</option>
+      <option>Malaysia</option>
+      <option>Singapore</option>
+    </select>
+  </div>
+
+</div>
+
+
+<div class="container my-5">
+
+  <!-- Filter + Sort Row -->
+  <div class="d-flex justify-content-between align-items-center mb-4 flex-wrap">
+    
+    <div class="d-flex gap-2">
+      <select class="form-select" style="width:150px;">
+        <option>Rating</option>
+        <option>5 Stars</option>
+        <option>4 Stars</option>
+        <option>3 Stars</option>
+      </select>
+
+      <select class="form-select" style="width:150px;">
+        <option>Locale</option>
+        <option>Malaysia</option>
+        <option>Singapore</option>
+      </select>
+    </div>
+
+    <div>
+      <select class="form-select" style="width:160px;">
+        <option>Most Recent</option>
+        <option>Highest Rated</option>
+        <option>Lowest Rated</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- Review Block -->
+  <div class="review mb-4 pb-4 border-bottom">
+    <div class="d-flex align-items-center mb-1">
+      <span class="stars text-warning">★★★★★</span>
+    </div>
+
+    <h6 class="fw-bold mb-1">love</h6>
+    <p class="text-muted small mb-1">Reviewed in Malaysia • 1 month ago</p>
+    <p class="mb-2">Hydrates the lips well. I use it daily at home too.</p>
+    <span class="badge bg-light text-dark small">Originally posted on sephora-au</span>
+  </div>
+
+  <!-- Review Block -->
+  <div class="review mb-4 pb-4 border-bottom">
+    <div class="stars text-warning">★★★★★</div>
+
+    <h6 class="fw-bold mb-1">Nice shade</h6>
+    <p class="text-muted small mb-1">Reviewed in Malaysia • 1 month ago</p>
+    <p class="mb-2">This shade suits me well. Loving it.</p>
+    <span class="badge bg-light text-dark small">Originally posted on sephora-au</span>
+  </div>
+
+  <!-- Review Block -->
+  <div class="review mb-4 pb-4 border-bottom">
+    <div class="stars text-warning">★★★☆☆</div>
+
+    <h6 class="fw-bold mb-1">N110</h6>
+    <p class="text-muted small mb-1">Reviewed in Singapore • 2 months ago</p>
+    <p class="mb-2">
+      Nothing special. Didn’t even last 2 hours without eating/drinking,
+      has a slight fragrance.
+    </p>
+    <span class="badge bg-light text-dark small">Originally posted on sephora-au</span>
+  </div>
+
+</div>
+
+<div class="container my-5">
+
+  <!-- Title -->
+  <h5 class="fw-bold mb-3">Frequently Viewed Together</h5>
+  <hr class="mb-4">
+
+  <!-- Scroll Row -->
+  <div class="d-flex overflow-auto gap-4 py-3">
+
+    <!-- Product Card -->
+    <div class="product-card text-center" style="min-width: 180px;">
+      <img src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/products/pictures/item/free/resize-w:480/000000000494434086/D2Pz6A1DcfL-000000000494434086_1.jpg" class="img-fluid mb-2" alt="">
+      <p class="text-uppercase fw-bold small mb-1 text-danger">New</p>
+      <p class="fw-bold mb-0 small">CLINIQUE</p>
+      <p class="text-muted small mb-1">Almost Lipstick • Nude Honey</p>
+      <p class="fw-bold">₹2400</p>
+    </div>
+
+    <!-- Product Card -->
+    <div class="product-card text-center" style="min-width: 180px;">
+      <img src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/products/pictures/item/free/resize-w:480/000000000494433955/bXGeC1XvqW-000000000494433955_1.jpg" class="img-fluid mb-2" alt="">
+      <p class="text-uppercase fw-bold small mb-1 text-danger"></p>
+      <p class="fw-bold mb-0 small">TOO FACED</p>
+      <p class="text-muted small mb-1">Lady Bold Cream Lipstick • Lady Bold</p>
+      <p class="fw-bold">₹2550</p>
+    </div>
+
+    <!-- Product Card -->
+    <div class="product-card text-center" style="min-width: 180px;">
+      <img src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/products/pictures/item/free/resize-w:480/000000000493842665/RncJsaYUaC-000000000493842665_1.jpg" class="img-fluid mb-2" alt="">
+      <p class="fw-bold mb-0 small">LANCÔME</p>
+      <p class="text-muted small mb-1">L'Absolu Rouge Intimate • 505 Attrape Coeur</p>
+      <p class="fw-bold">₹3200</p>
+    </div>
+
+    <!-- Product Card -->
+    <div class="product-card text-center" style="min-width: 180px;">
+      <img src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/products/pictures/item/free/resize-w:480/000000000493842682/LwDLdgDejSH-000000000493842682_1.jpg" class="img-fluid mb-2" alt="">
+      <p class="fw-bold mb-0 small">LANCÔME</p>
+      <p class="text-muted small mb-1">Absolu Rouge Cream • 397 Berry Noir</p>
+      <p class="fw-bold">₹3200</p>
+    </div>
+
+    <!-- Product Card -->
+    <div class="product-card text-center" style="min-width: 180px;">
+      <img src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/products/pictures/item/free/resize-w:480/000000000494228633/n9VlCZp2Gm-000000000494228633_1.jpg" class="img-fluid mb-2" alt="">
+      <p class="fw-bold mb-0 small">LAURA MERCIER</p>
+      <p class="text-muted small mb-1">Rouge Essentiel Silky Creme • Blush Pink</p>
+      <p class="fw-bold">₹3600</p>
+    </div>
+
+     <div class="product-card text-center" style="min-width: 180px;">
+      <img src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/products/pictures/item/free/resize-w:480/000000000494228861/4bkueWGOM-000000000494228861_1.jpg" class="img-fluid mb-2" alt="">
+      <p class="text-uppercase fw-bold small text-danger mb-1">Online Exclusive</p>
+      <p class="fw-bold mb-0 small">LAURA MERCIER</p>
+      <p class="text-muted small mb-1">High Vibe Lip Color • Blush Pink</p>
+      <p class="fw-bold">₹3100</p>
+    </div>
+
+     <div class="product-card text-center" style="min-width: 180px;">
+      <img src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/products/pictures/item/free/resize-w:480/000000000494278050/rPWLemVQC5-000000000494278050_1.png" class="img-fluid mb-2" alt="">
+      <p class="fw-bold mb-0 small">Dior</p>
+      <p class="text-muted small mb-1">Rouge Dior Forever Liquid Lipstick• 100 Forever Nude</p>
+      <p class="fw-bold">₹4700</p>
+    </div>
+
+     <div class="product-card text-center" style="min-width: 180px;">
+      <img src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/products/pictures/item/free/resize-w:480/000000000494283989/83iCbZYQmH-000000000494283989_1.jpg" class="img-fluid mb-2" alt="">
+      <p class="text-uppercase fw-bold small text-danger mb-1">Online Exclusive</p>
+      <p class="fw-bold mb-0 small">NARS</p>
+      <p class="text-muted small mb-1">Air Matte Lip Color• Shag</p>
+      <p class="fw-bold">₹2500</p>
+    </div>
+
+     <div class="product-card text-center" style="min-width: 180px;">
+      <img src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/products/pictures/item/free/resize-w:480/000000000494228879/fOuSsytEe-000000000494228879_1.jpg" class="img-fluid mb-2" alt="">
+      <p class="text-uppercase fw-bold small text-danger mb-1">Online Exclusive</p>
+      <p class="fw-bold mb-0 small">LAURA MERCIER</p>
+      <p class="text-muted small mb-1">High Vibe Lip Color • Blush Pink</p>
+      <p class="fw-bold">₹3000</p>
+    </div>
+
+  </div>
+</div>
+
+
+
+<!-- STICKY ADD TO BAG BAR -->
+<div id="stickyBar" class="sticky-bar shadow-lg">
+  <div class="container d-flex justify-content-between align-items-center py-2">
+    <div>
+      <h6 class="m-0 fw-bold">Rose Perfecto Shine Serum Lipstick</h6>
+      <p class="m-0 text-muted small">MRP ₹4,800</p>
+    </div>
+    <a href="cart.html"><button class="btn btn-danger fw-bold px-4 py-2">ADD TO BAG</button></a>
+  </div>
+</div>
+
+
+<!-- Footer Section -->
+<footer class="footer py-3 border-bottom border-top my-5">
+  <div class="container">
+    <div class="row text-center text-md-start align-items-center">
+      
+      <!-- About Us -->
+      <div class="col-12 col-md-3 mb-4">
+        <h6 class="fw-bold mb-3">ABOUT US</h6>
+        <ul class="list-unstyled">
+          <li><a href="#">About Sephora</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Use</a></li>
+          <li><a href="#">Sitemap</a></li>
+          <li><a href="#">International</a></li>
+        </ul>
+      </div>
+
+      <!-- Customer Care -->
+      <div class="col-12 col-md-3 mb-4">
+        <h6 class="fw-bold mb-3">CUSTOMER CARE</h6>
+        <ul class="list-unstyled">
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Delivery</a></li>
+          <li><a href="#">Find a Store</a></li>
+          <li><a href="#">Beauty Services</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Beauty Pass Rewards -->
+      <div class="col-12 col-md-3 mb-4 text-center">
+        <h6 class="fw-bold mb-3">BEAUTY PASS REWARDS</h6>
+        <img src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/organization/6513dff2b47f991415b97010/theme/assets/beauty-pass-logo.2f10a4314d05cde89ae125a6267b9e57.png" class="40%"  width="40%" alt="">
+        <a href="#" class="explore-btn">EXPLORE BENEFITS</a>
+      </div>
+
+      <!-- Connect With Us -->
+      <div class="col-12 col-md-3 mb-4 text-center">
+        <h6 class="fw-bold mb-3">CONNECT WITH US</h6>
+        <div class="d-flex justify-content-center gap-3 mb-3">
+          <a href="#" class="social-icon text-decoration-none"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-icon text-decoration-none"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-icon text-decoration-none"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="social-icon text-decoration-none"><i class="fab fa-youtube"></i></a>
+        </div>
+
+        <h6 class="fw-bold mb-2">PAYMENT OPTIONS</h6>
+        <div class="d-flex justify-content-center flex-wrap align-items-center gap-4">
+          <img src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/organization/6513dff2b47f991415b97010/theme/assets/PaymentFooter_1.73a7bba672fbaf6b717acccf79bfb8c7.jpg" alt="Visa" width="40">
+          <img src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/organization/6513dff2b47f991415b97010/theme/assets/PaymentFooter_2.705cc8b1a4bd86ca4b2c70808ef4a0cd.jpg" alt="Mastercard" width="40">
+          <img src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/organization/6513dff2b47f991415b97010/theme/assets/PaymentFooter_3.365241215853b4dec3fa4c62507a1934.jpg" alt="RuPay" width="40">
+          <img src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/organization/6513dff2b47f991415b97010/theme/assets/PaymentFooter_4.f546feef2f3739333612484ee356a65d.jpg" alt="AmEx" width="40"> <br>
+          <img src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/organization/6513dff2b47f991415b97010/theme/assets/PaymentFooter_5.b1fc243a8de6ff3af0ef803452c38f44.jpg" alt="UPI" width="40">
+          <img src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/organization/6513dff2b47f991415b97010/theme/assets/PaymentFooter_6.ad2a7bfcc0c9cf25efc19307c0b78b55.jpg" alt="UPI" width="60">
+          <img src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/organization/6513dff2b47f991415b97010/theme/assets/PaymentFooter_7.88e86501a1215b7d88f42c5ac3a38392.jpg" alt="UPI" width="60">
+          <img src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/organization/6513dff2b47f991415b97010/theme/assets/PaymentFooter_8.9a6f1c7bb0818c55206589b8f3377ad6.jpg" alt="UPI" width="60">
+          
+        </div>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+<script>
+  const stickyBar = document.getElementById("stickyBar");
+
+  window.addEventListener("scroll", () => {
+    // When the user scrolls more than 400px — show it
+    if (window.scrollY > 400) {
+      stickyBar.classList.add("show");
+    } else {
+      stickyBar.classList.remove("show");
+    }
+  });
+</script>
+
+
+<script>
+  function changeImage(el) {
+    document.getElementById("mainImg").src = el.src;
+
+    document.querySelectorAll(".thumb").forEach(t => t.classList.remove("active"));
+    el.classList.add("active");
+  }
+</script>
+  </body>
+  </html>

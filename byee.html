@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEPHORA | BYEE</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+    <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!--Fontawsome-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<style>
+    /* BASE */
+body {
+  background: #ffffff;
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+:root {
+  --seph-red: rgb(239, 61, 61);
+}
+
+/* STRIPES BACKGROUND */
+.stripes {
+  position: fixed;
+  inset: 0;
+  background: repeating-linear-gradient(
+    135deg,
+    rgba(0,0,0,0.04) 0 20px,
+    rgba(255,255,255,0) 20px 40px
+  );
+  z-index: -3;
+}
+
+/* GLOW BLOBS */
+.glow {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(120px);
+  z-index: -2;
+}
+.g1 {
+  width: 380px; height: 380px;
+  background: rgba(239, 61, 61, 0.45);
+  top: -10%; left: -5%;
+}
+.g2 {
+  width: 320px; height: 320px;
+  background: rgba(239, 61, 61, 0.25);
+  bottom: -10%; right: -5%;
+}
+
+/* SPARKLES */
+.spark {
+  position: absolute;
+  font-size: 24px;
+  color: rgba(239, 61, 61, 0.3);
+  animation: float 6s infinite ease-in-out;
+}
+.s1 { top: 22%; left: 20%; }
+.s2 { top: 65%; left: 80%; animation-delay: 1s; }
+.s3 { top: 45%; left: 90%; animation-delay: 2s; }
+.s4 { top: 70%; left: 10%; animation-delay: 3s; }
+
+@keyframes float {
+  0%,100% { transform: translateY(0); opacity: .7; }
+  50% { transform: translateY(-15px); opacity: 1; }
+}
+
+/* LOGO */
+.seph-logo {
+  height: 34px;
+  opacity: .9;
+}
+
+/* CIRCLE */
+.glow-circle {
+  background: radial-gradient(circle, #ffb3b3, var(--seph-red));
+  padding: 36px;
+  border-radius: 50%;
+  box-shadow: 0 0 40px rgba(239,61,61,0.4);
+}
+.tick {
+  font-size: 40px;
+  color: white;
+}
+
+/* TEXT */
+.title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  color: #111;
+  letter-spacing: .4px;
+}
+.subtitle {
+  max-width: 440px;
+  color: #444;
+  font-size: 1.1rem;
+}
+
+/* CARD */
+.order-card {
+  position: relative;
+  background: #fff;
+  border: 1px solid rgba(239, 61, 61, 0.25);
+  box-shadow: 0 10px 35px rgba(239,61,61,0.16);
+  max-width: 460px;
+  width: 100%;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+/* Shimmer */
+.shimmer {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -150%;
+  width: 200%;
+  height: 100%;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255,255,255,0.7),
+    transparent
+  );
+  animation: shine 3s infinite;
+}
+@keyframes shine {
+  0% { left: -150%; }
+  50% { left: 150%; }
+  100% { left: 150%; }
+}
+
+.label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--seph-red);
+  letter-spacing: 1px;
+}
+.prod-img {
+  height: 75px;
+}
+
+/* BUTTON */
+.lux-btn {
+  background: linear-gradient(135deg, var(--seph-red), rgb(255,100,100));
+  padding: 12px 32px;
+  color: white;
+  border-radius: 40px;
+  font-weight: 600;
+  text-decoration: none;
+  letter-spacing: .6px;
+  box-shadow: 0 6px 22px rgba(239, 61, 61, 0.45);
+  transition: .3s ease;
+}
+.lux-btn:hover {
+  transform: scale(1.06);
+  box-shadow: 0 8px 26px rgba(239, 61, 61, 0.55);
+}
+
+/* EMAIL */
+.email {
+  color: #666;
+}
+
+    
+</style>
+<body>
+
+    <div class="topbar bg-dark text-white small">
+    <div class="container d-flex justify-content-between align-items-center py-1">
+      <div>Free shipping on orders ₹xxxx • Easy returns</div>
+      <div class="d-none d-md-block">Delivering across India</div>
+    </div>
+  </div>
+
+  <!-- ======= TOP HEADER ======= -->
+  <div class="bg-white  py-2">
+    <div class="container d-flex justify-content-between align-items-center">
+      <img src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/company/5842/applications/6523fa5f41f4eb4c10a1d869/application/pictures/free-logo/resize-w:1280/b0ftwtPw4-Sephora-India.webp" width="20%" alt="">
+      <div class="search-bar d-flex align-items-center">
+        <input type="text" class="form-control form-control-sm me-2" placeholder="Search for brands and products">
+        <button class="btn btn-dark btn-sm"><i class="fa fa-search"></i></button>
+      </div>
+      <img src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/company/5842/applications/6523fa5f41f4eb4c10a1d869/theme/pictures/free/original/c1ecbef918fa__free_shipping_banner.png" width="20%" alt="">
+    </div>
+  </div>
+
+  <!-- ======= MAIN NAVBAR ======= -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm border-bottom">
+    <div class="container">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-center" id="mainNav">
+        <ul class="navbar-nav text-uppercase fw-semibold">
+          <li class="nav-item"><a class="nav-link" href="#">New</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Brands</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Makeup</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Skincare</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Hair</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Tools & Brushes</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Bath & Body</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Fragrance</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Clean</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Gifts</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Sale</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+    
+<div class="lux-wrapper d-flex flex-column align-items-center justify-content-center my-5">
+
+ 
+  
+
+  <!-- Glow blobs -->
+  <div class="glow g1"></div>
+  <div class="glow g2"></div>
+
+  <!-- Floating sparkles -->
+  <div class="spark s1">✦</div>
+  <div class="spark s2">✦</div>
+  <div class="spark s3">✦</div>
+  <div class="spark s4">✦</div>
+
+  <!-- Sephora logo -->
+  <img src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/company/5842/applications/6523fa5f41f4eb4c10a1d869/application/pictures/free-logo/resize-w:1440/b0ftwtPw4-Sephora-India.webp" class="seph-logo mb-4">
+
+  <!-- Red glowing circle -->
+  <div class="glow-circle mb-4">
+    <div class="tick">❤</div>
+  </div>
+
+  <!-- Title -->
+  <h1 class="title text-center mb-3">
+    Thank You for Your Order
+  </h1>
+
+  <p class="subtitle text-center mb-4">
+    Your beauty haul is on its way.  
+    Prepare for a dangerously gorgeous glow-up.
+  </p>
+
+  <!-- Glossy Card -->
+  <div class="order-card p-4 rounded text-center mb-5">
+    <p class="label">ORDER NUMBER</p>
+    <h6 class="fw-bold mb-3">#SPH-2025-77821</h6>
+
+    <p class="label">DELIVERY ETA</p>
+    <h6 class="fw-semibold mb-3">3–5 Business Days</h6>
+
+    <hr>
+
+    <div class="d-flex align-items-center justify-content-center gap-3 my-3">
+      <img src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/products/pictures/item/free/resize-w:1024/000000000494587189/-KI5bEUVL-000000000494587189_1.jpg" class="prod-img">
+      <div class="text-start">
+        <p class="fw-bold mb-1">GIVENCHY</p>
+        <p class="text-muted small mb-0">Rose Perfecto Shine • N110</p>
+      </div>
+    </div>
+
+    <!-- shimmer overlay -->
+    <div class="shimmer"></div>
+  </div>
+
+  <!-- Button -->
+  <a href="#" class="lux-btn mb-3">TRACK ORDER</a>
+
+  <p class="email small">
+    Confirmation sent to <strong>you@example.com</strong>
+  </p>
+
+</div>
+
+
+  <!-- Footer Section -->
+<footer class="footer py-3 border-bottom border-top my-5">
+  <div class="container">
+    <div class="row text-center text-md-start align-items-center">
+      
+      <!-- About Us -->
+      <div class="col-12 col-md-3 mb-4">
+        <h6 class="fw-bold mb-3">ABOUT US</h6>
+        <ul class="list-unstyled">
+          <li><a href="#">About Sephora</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Use</a></li>
+          <li><a href="#">Sitemap</a></li>
+          <li><a href="#">International</a></li>
+        </ul>
+      </div>
+
+      <!-- Customer Care -->
+      <div class="col-12 col-md-3 mb-4">
+        <h6 class="fw-bold mb-3">CUSTOMER CARE</h6>
+        <ul class="list-unstyled">
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Delivery</a></li>
+          <li><a href="#">Find a Store</a></li>
+          <li><a href="#">Beauty Services</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Beauty Pass Rewards -->
+      <div class="col-12 col-md-3 mb-4 text-center">
+        <h6 class="fw-bold mb-3">BEAUTY PASS REWARDS</h6>
+        <img src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/organization/6513dff2b47f991415b97010/theme/assets/beauty-pass-logo.2f10a4314d05cde89ae125a6267b9e57.png" class="40%"  width="40%" alt="">
+        <a href="#" class="explore-btn">EXPLORE BENEFITS</a>
+      </div>
+
+      <!-- Connect With Us -->
+      <div class="col-12 col-md-3 mb-4 text-center">
+        <h6 class="fw-bold mb-3">CONNECT WITH US</h6>
+        <div class="d-flex justify-content-center gap-3 mb-3">
+          <a href="#" class="social-icon text-decoration-none"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-icon text-decoration-none"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-icon text-decoration-none"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="social-icon text-decoration-none"><i class="fab fa-youtube"></i></a>
+        </div>
+
+        <h6 class="fw-bold mb-2">PAYMENT OPTIONS</h6>
+        <div class="d-flex justify-content-center flex-wrap align-items-center gap-4">
+          <img src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/organization/6513dff2b47f991415b97010/theme/assets/PaymentFooter_1.73a7bba672fbaf6b717acccf79bfb8c7.jpg" alt="Visa" width="40">
+          <img src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/organization/6513dff2b47f991415b97010/theme/assets/PaymentFooter_2.705cc8b1a4bd86ca4b2c70808ef4a0cd.jpg" alt="Mastercard" width="40">
+          <img src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/organization/6513dff2b47f991415b97010/theme/assets/PaymentFooter_3.365241215853b4dec3fa4c62507a1934.jpg" alt="RuPay" width="40">
+          <img src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/organization/6513dff2b47f991415b97010/theme/assets/PaymentFooter_4.f546feef2f3739333612484ee356a65d.jpg" alt="AmEx" width="40"> <br>
+          <img src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/organization/6513dff2b47f991415b97010/theme/assets/PaymentFooter_5.b1fc243a8de6ff3af0ef803452c38f44.jpg" alt="UPI" width="40">
+          <img src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/organization/6513dff2b47f991415b97010/theme/assets/PaymentFooter_6.ad2a7bfcc0c9cf25efc19307c0b78b55.jpg" alt="UPI" width="60">
+          <img src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/organization/6513dff2b47f991415b97010/theme/assets/PaymentFooter_7.88e86501a1215b7d88f42c5ac3a38392.jpg" alt="UPI" width="60">
+          <img src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/organization/6513dff2b47f991415b97010/theme/assets/PaymentFooter_8.9a6f1c7bb0818c55206589b8f3377ad6.jpg" alt="UPI" width="60">
+          
+        </div>
+      </div>
+
+    </div>
+  </div>
+</footer>
+</body>
+</html>
